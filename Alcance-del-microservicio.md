@@ -34,9 +34,11 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
 **Class endpoint**: /songs
 
 * GET /songs
-* GET /songs/:id
 * GET /songs?title
+* GET /songs/:id
+* GET /songs/spotify?title
 * POST /songs
+* POST /songs/ticket
 * PUT /songs/:id
 * DELETE /songs/:id
 
