@@ -6,15 +6,16 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
 
 ```
 {
-  id: { type: ObjectId },
   title: { type: string },
   artists: { type: string },
+  releaseDate: { type: Date },
   albumCover: { type: string },
   audioUrl: { type: string },
   videoUrl: { type: string },
-  releaseDate: { type: Date },
   lyrics: { type: string },
+  spotifyId: { type: string },
   likes: { type: [ObjectId] }
+  id: { type: ObjectId }
 }
 ```
 
@@ -25,6 +26,7 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
   song: { type: ObjectId },
   user: { type: Object },
   date: { type: Date },
+  id: { type: ObjectId }
 }
 ```
 
