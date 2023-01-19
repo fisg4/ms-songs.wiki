@@ -14,7 +14,7 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
   videoUrl: { type: string },
   lyrics: { type: string },
   spotifyId: { type: string },
-  likes: { type: [ObjectId] }
+  likes: { type: [ObjectId] },
   id: { type: ObjectId }
 }
 ```
