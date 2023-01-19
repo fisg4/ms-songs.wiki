@@ -9,12 +9,12 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
   id: { type: ObjectId },
   title: { type: string },
   artists: { type: string },
-  albumCover: {type: string},
-  audioUrl: {type: string},
-  videoUrl: {type: string},
+  albumCover: { type: string },
+  audioUrl: { type: string },
+  videoUrl: { type: string },
   releaseDate: { type: Date },
   lyrics: { type: string },
-  likes: {type: [ObjectId]}
+  likes: { type: [ObjectId] }
 }
 ```
 
