@@ -6,7 +6,7 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
 
 ```
 {
-  id: { type: number },
+  id: { type: ObjectId },
   title: { type: string },
   artists: { type: string },
   albumCover: {type: string},
@@ -14,7 +14,7 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
   videoUrl: {type: string},
   releaseDate: { type: Date },
   lyrics: { type: string },
-  likes: {type: [string]}
+  likes: {type: [ObjectId]}
 }
 ```
 
@@ -22,9 +22,9 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
 
 ```
 {
-  id: { type: number },
-  user: { type: User },
-  song: { type: Song }
+  song: { type: ObjectId },
+  user: { type: Object },
+  date: { type: Date },
 }
 ```
 
