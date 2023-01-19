@@ -8,10 +8,13 @@ El microservicio de Canciones (ms-songs) es el responsable de gestionar todas la
 {
   id: { type: number },
   title: { type: string },
-  genre: { type: string },
-  date: { type: Date },
+  artists: { type: string },
+  albumCover: {type: string},
+  audioUrl: {type: string},
+  videoUrl: {type: string},
+  releaseDate: { type: Date },
   lyrics: { type: string },
-  url: { type: string } 
+  likes: {type: [string]}
 }
 ```
 
